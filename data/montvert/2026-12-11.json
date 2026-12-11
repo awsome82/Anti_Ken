@@ -1,0 +1,267 @@
+{
+  "course": "montvert",
+  "courseName": "Montvert CC (몽베르 CC)",
+  "scrapedAt": "2026-12-11T13:53:01.411Z",
+  "scrapedDate": "2026-12-11",
+  "totalDatesScraped": 8,
+  "dates": {
+    "20261211": {
+      "dayOfWeek": "Friday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261212": {
+      "dayOfWeek": "Saturday",
+      "teetimes": [
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:42",
+          "holes": 18,
+          "fee": 130000,
+          "event": ""
+        }
+      ],
+      "stats": {
+        "minFee": 130000,
+        "maxFee": 130000,
+        "avgFee": 130000,
+        "medianFee": 130000,
+        "count": 1
+      }
+    },
+    "20261213": {
+      "dayOfWeek": "Sunday",
+      "teetimes": [
+        {
+          "course": "망무봉(IN)",
+          "time": "09:50",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "10:18",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "10:18",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "10:39",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "10:39",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "10:46",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "10:53",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "10:53",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "11:00",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:07",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:14",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "11:14",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "11:21",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:28",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:42",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "11:42",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:49",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "11:49",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:56",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "11:56",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "12:03",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "12:03",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "12:10",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        }
+      ],
+      "stats": {
+        "minFee": 120000,
+        "maxFee": 120000,
+        "avgFee": 120000,
+        "medianFee": 120000,
+        "count": 23
+      }
+    },
+    "20261214": {
+      "dayOfWeek": "Monday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261215": {
+      "dayOfWeek": "Tuesday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261216": {
+      "dayOfWeek": "Wednesday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261217": {
+      "dayOfWeek": "Thursday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261218": {
+      "dayOfWeek": "Friday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    }
+  }
+}
