@@ -1,0 +1,150 @@
+{
+  "course": "montvert",
+  "courseName": "Montvert CC (몽베르 CC)",
+  "scrapedAt": "2026-12-12T13:51:01.924Z",
+  "scrapedDate": "2026-12-12",
+  "totalDatesScraped": 7,
+  "dates": {
+    "20261212": {
+      "dayOfWeek": "Saturday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261213": {
+      "dayOfWeek": "Sunday",
+      "teetimes": [
+        {
+          "course": "망무봉(IN)",
+          "time": "11:14",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:28",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:42",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:49",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "11:49",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "11:56",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "11:56",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(IN)",
+          "time": "12:03",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        },
+        {
+          "course": "망무봉(OUT)",
+          "time": "12:03",
+          "holes": 18,
+          "fee": 120000,
+          "event": ""
+        }
+      ],
+      "stats": {
+        "minFee": 120000,
+        "maxFee": 120000,
+        "avgFee": 120000,
+        "medianFee": 120000,
+        "count": 9
+      }
+    },
+    "20261214": {
+      "dayOfWeek": "Monday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261215": {
+      "dayOfWeek": "Tuesday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261216": {
+      "dayOfWeek": "Wednesday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261217": {
+      "dayOfWeek": "Thursday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    },
+    "20261218": {
+      "dayOfWeek": "Friday",
+      "teetimes": [],
+      "stats": {
+        "minFee": null,
+        "maxFee": null,
+        "avgFee": null,
+        "medianFee": null,
+        "count": 0
+      }
+    }
+  }
+}
